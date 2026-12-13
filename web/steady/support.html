@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Steady Support</title>
-  <meta name="description" content="Help with Steady for iPhone: Apple Health, calories from Cal AI, the coach, iCloud, export and contact.">
+  <meta name="description" content="Help with Steady for iPhone: logging food, Apple Health, Cal AI, the subscription, the coach, iCloud, export and contact.">
   <meta name="theme-color" content="#0A0C0C">
   <link rel="canonical" href="https://jnnabugwu.dev/steady/support">
   <link rel="icon" type="image/png" href="/steady/img/icon-64.png">
@@ -17,6 +17,7 @@
       <a class="brand" href="/steady/"><img src="/steady/img/icon-64.png" alt="" width="32" height="32"><span>Steady</span></a>
       <nav class="topnav" aria-label="Steady">
         <a href="/steady/">Overview</a>
+        <a href="/steady/roadmap">Roadmap</a>
         <a href="/steady/support" aria-current="page">Support</a>
         <a href="/steady/privacy">Privacy</a>
       </nav>
@@ -36,13 +37,24 @@
     <h2>Common questions</h2>
     <div class="faq">
       <details>
-        <summary>How do my calories eaten get into Steady?</summary>
-        <p>Two ways:</p>
+        <summary>How do I log food?</summary>
+        <p>Tap the + beside the tabs. Free: add a food by hand, scan a barcode, read a Nutrition Facts label, search for a food, or tap a saved or recent food to log it again. With the subscription: snap a photo or describe the meal, typed or said out loud.</p>
+        <p>An estimate runs in the background: you're back on Today straight away, and a notification (if you allow it) says when it's ready. Nothing counts until you've reviewed it. Everything you save goes to Apple Health, with protein, carbs and fat when you add them.</p>
+      </details>
+
+      <details>
+        <summary>I already use Cal AI. Do I need to log twice?</summary>
+        <p>No. Keep logging in Cal AI and Steady reads it:</p>
         <ul>
-          <li><strong>Apple Health (easiest).</strong> If your food tracker saves to Apple Health (Cal AI and many others do), turn that on in the tracker's settings. Then in Steady, go to Settings → Apple Health → Connect Apple Health and allow Dietary Energy.</li>
-          <li><strong>A Cal AI PDF export.</strong> Export a PDF from Cal AI, then tap the import button at the top right of Today and pick the file.</li>
+          <li><strong>Apple Health (easiest).</strong> Turn on saving to Apple Health in Cal AI's settings. Then in Steady, open Settings (the gear at the top of Today) → Apple Health → Connect Apple Health and allow Dietary Energy.</li>
+          <li><strong>A Cal AI PDF export.</strong> Export a PDF from Cal AI, then tap the import button at the top of the Week tab and pick the file.</li>
         </ul>
-        <p>When Apple Health has calories for a day, Steady shows that number in place of an imported one.</p>
+        <p>When another app has saved calories for a day in Apple Health, Steady shows that number in place of an imported one. Food you log in Steady is added to whichever the day has.</p>
+      </details>
+
+      <details>
+        <summary>Steady can't save to Apple Health.</summary>
+        <p>Steady asks to save weight the first time you log one, and to save food the first time you save food. If you said no, turn it on in Settings → Health → Data Access &amp; Devices → Steady. Steady only ever changes or deletes food it saved itself.</p>
       </details>
 
       <details>
@@ -56,8 +68,14 @@
       </details>
 
       <details>
-        <summary>The coach says it can't run.</summary>
-        <p>The coach runs on your iPhone with Apple Intelligence, so it needs an iPhone that supports Apple Intelligence, on iOS 26 or later, with it turned on in Settings → Apple Intelligence &amp; Siri. The model may also need time to finish downloading. The Coach tab says which of these applies. Everything else in Steady works without it.</p>
+        <summary>What's in the subscription?</summary>
+        <p>The coach (up to 15 chat messages a day, plus your weekly coach check-in) and food estimates (up to 5 photos and 15 described meals a day). Everything else is free: your daily check-in, adding food by hand, barcodes, labels, search, saved foods, Today, the Week tab, Cal AI imports, craving support and export.</p>
+        <p>It's $10.99 a month or $89.99 a year in the US, with a free first week. You buy, manage and cancel it through Apple: in Steady, Settings → Subscription → Manage subscription, or in your Apple Account's subscriptions. On a new iPhone, Settings → Subscription → Restore purchases.</p>
+      </details>
+
+      <details>
+        <summary>The coach or an estimate says it can't run.</summary>
+        <p>Both need the subscription and an internet connection, and each asks once before it sends anything: the coach in Settings → Coach, food estimates in Settings → Food estimates. The Coach tab says why it can't run, for example that it's turned off or that this iPhone can't be verified. Past a daily limit, Steady says when it resets, in your local time. Everything else in Steady works without them.</p>
       </details>
 
       <details>
@@ -66,8 +84,18 @@
       </details>
 
       <details>
+        <summary>Can Steady remind me to check in?</summary>
+        <p>Yes, if you want it. Turn it on in Settings → Check-in reminder and pick a time. Press and hold the notification to answer Logged fully, Partial or Skipped without opening Steady.</p>
+      </details>
+
+      <details>
+        <summary>How do I turn off usage sharing?</summary>
+        <p>Settings → Usage sharing → Share anonymous usage. Steady stops sending at once. The events never include a Health value, what you ate or anything you write; the <a href="/steady/privacy">privacy policy</a> lists them.</p>
+      </details>
+
+      <details>
         <summary>Do I need iCloud?</summary>
-        <p>No. Without iCloud, Steady works normally and keeps your data on the phone, and a banner on Today says it won't sync. Once you sign in, your check-ins and imported days sync to your own private iCloud. Apple Health values, cravings and coach chats never go to iCloud through Steady.</p>
+        <p>No. Without iCloud, Steady works normally and keeps your data on the phone, and a banner on Today says it won't sync. Once you sign in, your check-ins and imported days sync to your own private iCloud. Apple Health values, cravings, coach chats and saved foods never go to iCloud through Steady.</p>
       </details>
 
       <details>
@@ -75,6 +103,8 @@
         <ul>
           <li><strong>Export:</strong> Settings → Export, as CSV or JSON.</li>
           <li><strong>Cravings or coach history:</strong> Settings → Cravings → Delete craving history, and Settings → Coach → Delete coach history.</li>
+          <li><strong>Saved foods:</strong> Settings → Saved foods.</li>
+          <li><strong>Food you logged:</strong> tap it on Today's food card to edit or delete it, or delete it in the Health app.</li>
           <li><strong>Sample data:</strong> Settings → Sample data → Remove sample days.</li>
           <li><strong>Everything:</strong> delete the app, then remove Steady's iCloud data in Settings → [your name] → iCloud → Manage Storage.</li>
         </ul>
@@ -87,7 +117,7 @@
 
       <details>
         <summary>Will Steady tell me what to eat?</summary>
-        <p>No. Steady and its coach never set calorie targets, weight goals or diets, and nothing in it is medical advice. For questions about your health, talk to a doctor. If food or eating feels hard to manage, the ANAD helpline (US) is 1-888-375-7767, and you can call or text 988 in a crisis.</p>
+        <p>No. Steady and its coach never set calorie targets, weight goals or diets, never call a food good or bad, and nothing in it is medical advice. For questions about your health, talk to a doctor. If food or eating feels hard to manage, the ANAD helpline (US) is 1-888-375-7767, and you can call or text 988 in a crisis.</p>
       </details>
     </div>
   </main>
@@ -96,6 +126,7 @@
     <div class="wrap">
       <nav aria-label="Footer">
         <a href="/steady/">Overview</a>
+        <a href="/steady/roadmap">Roadmap</a>
         <a href="/steady/privacy">Privacy policy</a>
         <a href="/">Made by Jordan Nnabugwu</a>
       </nav>

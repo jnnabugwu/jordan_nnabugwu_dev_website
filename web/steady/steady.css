@@ -101,13 +101,16 @@ h2 { font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 38px); line
 .feature h3 { font-family: var(--font-display); font-size: 26px; line-height: 1.2; letter-spacing: -0.015em; font-weight: 700; }
 .feature p { margin-top: 14px; color: var(--text-2); }
 .feature .kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
+.feature.solo { grid-template-columns: 1fr; max-width: 760px; }
+.feature ul { margin-top: 14px; padding-left: 22px; display: grid; gap: 10px; color: var(--text-2); }
+.feature li strong { color: var(--text); font-weight: 600; }
 .k-eaten { color: var(--eaten); }
 .k-burned { color: var(--burned); }
 .k-steps { color: var(--steps); }
 .k-teal { color: var(--teal-light); }
 
 /* Privacy strip */
-.privacy-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.privacy-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .privacy-grid h3 { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
 .privacy-grid p { color: var(--text-3); font-size: 15px; }
 
