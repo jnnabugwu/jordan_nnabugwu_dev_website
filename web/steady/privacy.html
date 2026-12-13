@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Steady Privacy Policy</title>
-  <meta name="description" content="Steady has no servers, no accounts and no tracking. Your data stays on your iPhone and in your own private iCloud.">
+  <meta name="description" content="What Steady does with your data: what stays on your iPhone and in your private iCloud, and what the coach, food estimates, barcode lookups, purchases and usage events send.">
   <meta name="theme-color" content="#0A0C0C">
   <link rel="canonical" href="https://jnnabugwu.dev/steady/privacy">
   <link rel="icon" type="image/png" href="/steady/img/icon-64.png">
@@ -25,73 +25,423 @@
 
   <main class="wrap narrow doc">
     <h1>Steady Privacy Policy</h1>
-    <p class="meta">Effective 27 October 2026</p>
+    <p class="meta">Effective 11 December 2026</p>
 
-    <p>Steady is an iPhone app that shows your daily calories and a simple end-of-day check-in. This policy describes what the app does with your data.</p>
-
+    <p>Steady is an app for iPhone and Mac that shows your daily calories and a simple end-of-day
+    check-in. This policy describes what the app does with your data.</p>
     <h2>The short version</h2>
-    <div class="card summary">
-      <ul>
-        <li>Steady has no servers and no accounts of its own. Your Apple ID and iCloud are the only account.</li>
-        <li>Your data stays on your iPhone and in your own private iCloud storage. The developer can't see it.</li>
-        <li>No analytics, no ads, no tracking, no third-party services.</li>
-      </ul>
-    </div>
-
+    <ul>
+    <li>Steady has no accounts of its own. Your Apple ID and iCloud are the only account.</li>
+    <li>Your data stays on your devices and in your own private iCloud storage. The developer
+      can't see it.</li>
+    <li>There are a few exceptions, each described below. The first is the coach, and only if you turn it on. Then what a conversation needs
+      goes through one small Steady server, which keeps none of it, to Anthropic, the company
+      that makes the Claude model the coach uses, only to write the coach's replies. See
+      "Coach" below. From version 1.2.0, food estimates work the same way, and only if you allow
+      them: see "Food estimates".</li>
+    <li>The second is anonymous usage events, on unless you turn them off: that something
+      happened, such as "a check-in was saved" or "the Week screen was opened", with a few
+      yes/no answers, labels or counts (such as seconds spent on a screen), so the developer can
+      see what's used. Never a Health value or a calorie amount, what a craving was about, or
+      anything you write (see "Anonymous usage events").</li>
+    <li>From version 1.2.0, scanning a barcode on iPhone sends the barcode's number to Open Food
+      Facts, a free, open food database, to look the product up, and searching for a food sends
+      the words you search for; each with what any web request carries (the app's name and your
+      IP address) and no account or ID. See "Scanning a barcode or searching for a food".</li>
+    <li>The coach is a subscription. If you subscribe, the purchase goes through Apple and
+      RevenueCat, a purchase service, under a random ID with no sign-in, and Steady's coach server
+      checks Apple's signed record of it. Neither RevenueCat nor Steady's server gets your name,
+      email or Health data. See "Subscription".</li>
+    <li>No ads and no tracking. Nothing is ever used for advertising.</li>
+    </ul>
     <h2>What Steady stores</h2>
     <ul>
-      <li><strong>Calories eaten.</strong> When you import a Cal AI PDF export, Steady reads each day's total calories eaten and saves those daily totals. The PDF itself isn't kept. Calories eaten can also come from Apple Health (see below); those aren't saved.</li>
-      <li><strong>Check-ins.</strong> Your end-of-day status for each day (logged, partial or skipped).</li>
+    <li><strong>Calories eaten.</strong> When you import a Cal AI PDF export, Steady reads each day's total
+      calories eaten and saves those daily totals. The PDF itself isn't kept. On iPhone, calories
+      eaten can also come from Apple Health (see below); those aren't saved by Steady, and
+      neither is food you log in Steady (from version 1.2.0), which goes into Apple Health.</li>
+    <li><strong>Check-ins.</strong> Your end-of-day status for each day (logged, partial or skipped).</li>
     </ul>
-    <p>This data is stored on your iPhone and in your own private iCloud storage (the CloudKit private database for your Apple ID), so it stays in sync across devices signed in to your Apple ID and carries over to a new iPhone. Only you can access your private iCloud data; the developer can't. If your iPhone isn't signed into iCloud, your data stays only on that iPhone until you sign in.</p>
-
+    <p>This data is stored on your device and in your own private iCloud storage (the CloudKit
+    private database for your Apple ID), so your iPhone and Mac stay in sync. Only you can access
+    your private iCloud data; the developer can't. If your device isn't signed into iCloud, your
+    data stays only on that device until you sign in.</p>
+    <p>From version 1.2.0, on iPhone, a meal waiting for its estimate (when you logged it, the words
+    you typed or said about it, and the estimate once it comes back) is kept <strong>on that iPhone</strong>
+    only, like craving check-ins: not in iCloud storage, and not synced to your other devices.
+    iOS includes it in an iCloud Backup of the phone like any other app data. It's deleted when
+    you save the meal to Apple Health or throw it away, and after 24 hours at the latest.</p>
+    <p>From version 1.2.0, on iPhone, the foods you save to log again (each one's name, amount,
+    calories, protein, carbs and fat, whether its numbers were an estimate, and when you saved it)
+    are kept <strong>on that iPhone</strong> only, in the same way: not in iCloud storage, not synced to your
+    other devices, and included in an iCloud Backup of the phone like any other app data. Editing
+    or deleting a saved food never changes food already in Apple Health. You can delete them all
+    in Settings → Saved foods. The recent foods shown next to them aren't saved anywhere: Steady
+    reads them from the food it wrote to Apple Health in the last 30 days.</p>
+    <h2>Getting started</h2>
+    <p>The first time you open Steady on iPhone, a short introduction asks a few questions, each of
+    which you can skip: how you track what you eat, what your week looks like, what gets in the
+    way of logging, how you'd like the coach to talk to you, and anything else the coach should
+    know. If you're updating from an earlier version of Steady, you see it once too, on the
+    first launch after the update.</p>
+    <p>Steady keeps your answers, and whether you've finished the introduction:</p>
+    <ul>
+    <li>If you tap "Not now", the introduction is done: it doesn't come back on its own, and the
+      answers you gave so far are kept.</li>
+    <li>If you close the app partway through, Steady also keeps the screen you were on, and the
+      introduction picks up there the next time you open the app.</li>
+    </ul>
+    <p>Where your answers go:</p>
+    <ul>
+    <li>They're stored <strong>on that iPhone</strong> only, in the app's own storage, like craving check-ins:
+      not in iCloud storage, and not synced to your other devices. iOS includes them in an
+      iCloud Backup of the phone like any other app data. Deleting the app removes them.</li>
+    <li><strong>For now they aren't sent anywhere</strong>: not to the coach, not to Anthropic, not to Steady's
+      coach server. If a later version lets the coach use them, Steady will say so and ask for
+      your permission again before anything is sent.</li>
+    <li>"Where did you hear about Steady?" isn't stored. The answer is sent as one anonymous usage
+      event, unless you've turned usage sharing off (see "Anonymous usage events").</li>
+    </ul>
     <h2>Craving check-ins</h2>
-    <p>When you use "Having a craving?", Steady records each finished check-in: when it started and ended, how strong the craving was (1 to 5) at the start and, if you said, at the end, what you said was behind it (for example bored or tired), whether you took the guided minute, and how it ended (having it, it passed, not sure, or hungry). It doesn't record what food it was, calories, your location or any notes.</p>
+    <p>On iPhone, when you use "Having a craving?", Steady records each finished check-in: when it
+    started and ended, how strong the craving was (1 to 5) at the start and, if you said, at the
+    end, what you said was behind it (for example bored or tired), whether you took the guided
+    minute, and how it ended (having it, it passed, not sure, or hungry). It doesn't record what
+    food it was, calories, your location or any notes.</p>
     <ul>
-      <li>Craving check-ins are stored <strong>on that iPhone</strong>, in the app's own storage. Steady doesn't put them in iCloud storage or sync them to your other devices. If your iPhone backs up to iCloud (Settings → [your name] → iCloud → iCloud Backup), iOS includes them in that device backup like any other app data, so they come back if you restore your phone from it.</li>
-      <li>You can delete them at any time in Steady's Settings → Cravings → "Delete craving history". Deleting the app also removes them from the iPhone; an earlier iCloud Backup of the phone may still contain them until that backup is replaced or deleted.</li>
-      <li>They aren't included in the data export.</li>
+    <li>Craving check-ins are stored <strong>on that iPhone</strong>, in the app's own storage. Steady doesn't
+      put them in iCloud storage or sync them to your other devices, and the Mac app doesn't
+      have them. If your iPhone backs up to iCloud (Settings → [your name] → iCloud → iCloud
+      Backup), iOS includes them in that device backup like any other app data, so they come
+      back if you restore your phone from it.</li>
+    <li>You can delete them at any time in Steady's Settings → Cravings → "Delete craving
+      history". Deleting the app also removes them from the iPhone; an earlier iCloud Backup of
+      the phone may still contain them until that backup is replaced or deleted.</li>
+    <li>They aren't included in the data export.</li>
+    <li>They're never shared with anyone, with one exception: if you turn on the coach, a coach
+      conversation sends that week's craving check-ins to Anthropic, only to write the coach's
+      replies (see "Coach"). They're never used for advertising.</li>
     </ul>
-
     <h2>Coach</h2>
-    <p>Steady's coach talks with you about your week: what you logged, your check-ins, your steps and your craving check-ins. It uses Apple's on-device model (Apple Intelligence), so it works only on an iPhone that supports Apple Intelligence, with it turned on.</p>
+    <p>On iPhone, Steady's coach talks with you about your week: what you logged, your check-ins,
+    your steps and your craving check-ins. It's powered by Claude, an AI model made by
+    <a href="https://www.anthropic.com">Anthropic</a>. The coach is <strong>off until you turn it on</strong>: the first
+    time you open it, Steady shows what it sends and asks first, and nothing is sent unless you
+    tap "Allow and continue". It also needs a subscription (see "Subscription"). You can turn it
+    off any time in Settings → Coach, which stops it sending anything at once, including a reply
+    that's still coming in.</p>
+    <p><strong>What's sent, and only while the coach is on:</strong></p>
     <ul>
-      <li>The coach runs <strong>entirely on your iPhone</strong>. What you type and what it replies are never sent to a server, to the developer or to Apple's cloud models.</li>
-      <li>Your conversations with the coach (the transcript and a short summary of each session) stay <strong>on that iPhone</strong>, like craving check-ins. Steady doesn't put them in iCloud storage or sync them to your other devices. If your iPhone backs up to iCloud, iOS includes them in that device backup like any other app data.</li>
-      <li>You can delete them at any time in Steady's Settings → Coach → "Delete coach history". Deleting the app also removes them from the iPhone; an earlier iCloud Backup of the phone may still contain them until that backup is replaced or deleted.</li>
-      <li>The data export (JSON) includes each coach session's date, kind (weekly check-in or chat) and summary, not the full transcript. A summary may mention numbers the coach talked about, such as your steps.</li>
-      <li>The coach isn't medical advice and can't diagnose or treat anything. It won't set calorie targets, weight goals or diets. For questions about your health, talk to a doctor.</li>
+    <li>each day's check-in for the week the conversation is about (logged, partial or skipped);</li>
+    <li>calories eaten (other apps' total in Apple Health, or the one from your Cal AI import, plus,
+      from version 1.2.0, any food you logged in Steady), steps, active energy and resting energy
+      from Apple Health (not protein, carbs or fat);</li>
+    <li>your craving check-ins for that week: how many, and the time of day, plus what you said
+      was behind them in the weekly check-in;</li>
+    <li>what you type to the coach, and its replies so far in the conversation.</li>
     </ul>
-
+    <p>Weight isn't sent. Your answers to the introduction's questions (see "Getting started")
+    aren't sent either, including how you'd like the coach to talk to you and anything else you
+    said it should know: for now they stay on your iPhone. Nothing is sent from Steady's other
+    screens, only from a coach conversation.</p>
+    <p><strong>Where it goes:</strong> each reply is a request from your iPhone to Steady's coach server, which
+    passes it on to Anthropic's API and streams the reply back. Steady's server doesn't keep
+    what's in the conversation: it doesn't store or log what you said or what the coach
+    replied. To stop misuse, each request carries an Apple App Attest signature proving it comes
+    from the genuine Steady app on a real iPhone, and the server counts requests per iPhone for a
+    daily limit; neither identifies you. Each request also carries Apple's signed record of your
+    subscription, which only Steady's server sees (see "Subscription").</p>
+    <p>Anthropic receives this only to write the coach's replies. Steady's server adds nothing that
+    identifies you or your iPhone: it doesn't pass on the App Attest key or any other identifier.
+    What you type to the coach is sent as you wrote it.
+    Under its API terms it deletes it
+    within 30 days and doesn't use it to train its models. It may keep a conversation longer
+    only if its automated safety systems flag it (up to two years) or the law requires it.
+    Sources: Anthropic's
+    <a href="https://privacy.claude.com/en/articles/7996866">commercial data retention policy</a>,
+    <a href="https://platform.claude.com/docs/en/manage-claude/api-and-data-retention">API and data retention</a>
+    ("How Anthropic approaches data retention") and its
+    <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. Nothing sent to the coach is ever
+    used for advertising.</p>
+    <ul>
+    <li>Your conversations with the coach (the transcript and a short summary of each session)
+      are saved <strong>only on that iPhone</strong>, like craving check-ins. Steady doesn't put them in
+      iCloud storage or sync them to your other devices, and the Mac app has no coach. If your
+      iPhone backs up to iCloud, iOS includes them in that device backup like any other app
+      data.</li>
+    <li>Whether you turned the coach on is also kept only on that iPhone (and in its device
+      backup, the same way).</li>
+    <li>You can delete your conversations at any time in Steady's Settings → Coach → "Delete coach
+      history". Turning the coach off doesn't delete them. Deleting the app also removes them
+      from the iPhone; an earlier iCloud Backup of the phone may still contain them until that
+      backup is replaced or deleted.</li>
+    <li>The data export (JSON) includes each coach session's date, kind (weekly check-in or chat)
+      and summary, not the full transcript. A summary may mention numbers the coach talked
+      about, such as your steps.</li>
+    <li>The coach isn't medical advice and can't diagnose or treat anything. It won't set calorie
+      targets, weight goals or diets. For questions about your health, talk to a doctor.</li>
+    </ul>
+    <h2>Food estimates</h2>
+    <p>From version 1.2.0, on iPhone, Steady can estimate a meal from a photo you take or from what
+    you type or say about it. Estimates are <strong>off until you allow them</strong>: the first time you ask
+    for one, Steady shows what it sends and asks first, and nothing is sent unless you tap "Allow
+    and continue". This is its own permission, separate from the coach's. Estimates need a
+    subscription (see "Subscription"). Adding food by hand never sends anything to Steady's server
+    or Anthropic.</p>
+    <p><strong>What's sent, and only for an estimate:</strong> the photo, or the words you typed or said about the
+    meal, plus your iPhone's language and region, so the estimate uses your units. Nothing else:
+    no Apple Health data, no check-ins, no craving check-ins, and nothing from "Getting started".</p>
+    <ul>
+    <li><strong>Your voice stays on your iPhone.</strong> Speech is turned into text on the iPhone; the audio is
+      never stored or sent.</li>
+    <li><strong>A photo stays on your iPhone only while its estimate is waiting</strong>, a day at most, then
+      it's deleted. If an estimate fails, the photo is kept for Try again until it's answered.
+      Steady never saves it to your photo library, and it's shrunk (to about 1 megapixel) and
+      stripped of its location and camera details before it's kept or sent. While it waits, it's
+      a file in Steady's temporary storage on that iPhone, left out of your device backup and
+      never in iCloud. It's also deleted if you discard the meal or check it, and any photo still
+      there after 24 hours is deleted the next time you open Steady. iOS may clear it sooner; the
+      meal then says so, and you can add it by hand.</li>
+    <li><strong>The camera</strong> is used only on the Snap a photo screen, after you agree to estimates and
+      allow it on iOS's own camera prompt. Steady explains why before that prompt. No sound is
+      recorded. <strong>Choosing a photo instead</strong> uses iOS's photo picker: Steady sees only the photo
+      you pick, and never asks for access to your photo library.</li>
+    <li><strong>Where it goes:</strong> through Steady's server, which keeps no copy (it doesn't store or log the
+      photo, the words or the estimate), to Anthropic, only to estimate the meal. The same App
+      Attest signature and subscription record as the coach's requests go with it (see "Coach"
+      and "Subscription"), and the server counts estimates per subscription for the daily limits:
+      5 photo estimates and 15 described meals a day.</li>
+    <li><strong>Anthropic's retention</strong> is the same as for the coach: under its API terms it deletes it
+      within 30 days and doesn't use it to train its models. It may keep it longer only if its
+      automated safety systems flag it (up to two years) or the law requires it. The sources are
+      under "Coach".</li>
+    <li><strong>Nothing is saved to Apple Health until you check it.</strong> You see every item and number, can
+      change any of them, and only what you save goes to Apple Health (see "Apple Health").</li>
+    <li><strong>While an estimate is on its way,</strong> the meal waits on your iPhone (what you typed or said,
+      when, and the estimate once it's back), in a file kept only on that iPhone and in its device
+      backup, never in iCloud. It's removed once you check it, discard it, or after 24 hours.
+      Today shows it as waiting, but until you check it, it isn't counted anywhere: not in
+      Today's totals, not in the coach's week.</li>
+    <li><strong>When an estimate is ready</strong> and you're not in Steady, your iPhone shows a notification
+      saying which meal it is, its items and calories, if you allow notifications. Steady asks
+      once, after your first estimate. It's made on the iPhone itself; nothing about it goes to
+      Steady's server, Apple's push service or anyone else. You can turn it off in the iPhone's
+      Settings → Notifications → Steady (the same switch as the check-in reminder's).</li>
+    <li>Whether you allowed food estimates is kept only on that iPhone (and in its device backup),
+      like the coach's. You can turn them off any time in Settings → Food estimates, which stops
+      them sending anything at once.</li>
+    </ul>
+    <h2>Reading a nutrition label</h2>
+    <p>From version 1.2.0, on iPhone, Steady can read a food's Nutrition Facts label with the camera
+    (+ → Read a label). It's free, it isn't a food estimate, and it needs no permission beyond the
+    camera's.</p>
+    <ul>
+    <li><strong>Everything happens on your iPhone.</strong> Apple's text recognition reads the label on the
+      iPhone. Neither the photo nor the text read from it is sent anywhere, to Steady's server or
+      anyone else.</li>
+    <li><strong>The photo isn't kept.</strong> It's held in the iPhone's memory only while it's read, then
+      dropped: never saved to a file, to your photo library or to Steady's data.</li>
+    <li><strong>Nothing is saved to Apple Health until you check it.</strong> You see every number, fill in any
+      Steady couldn't read, and choose how many servings; only what you save goes to Apple Health
+      (see "Apple Health").</li>
+    </ul>
+    <h2>Scanning a barcode or searching for a food</h2>
+    <p>From version 1.2.0, on iPhone, Steady can scan a packaged food's barcode (+ → Scan a barcode),
+    or search for a food by name (+ → Search foods), and look it up in
+    <a href="https://world.openfoodfacts.org">Open Food Facts</a>, a free, open database of food products
+    that its contributors build. Both are free, neither is a food estimate, and scanning needs no
+    permission beyond the camera's.</p>
+    <ul>
+    <li><strong>The scan happens on your iPhone.</strong> Apple's barcode scanner reads the camera's picture on
+      the iPhone. No photo is taken or kept.</li>
+    <li><strong>What's sent, and to whom:</strong> the barcode's number (such as 0009800895250), straight from
+      your iPhone to Open Food Facts, to look the product up. No account, no name, no ID for you or
+      your iPhone, and nothing about you or what you've logged. The request names the
+      app (Steady and its GitHub address), as Open Food Facts asks apps to. Like any website, Open
+      Food Facts receives your IP address with the request; how it handles it is in its
+      <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>. It doesn't go through Steady's
+      server, and Steady doesn't keep the barcode.</li>
+    <li><strong>Searching:</strong> as you type, Steady shows the saved and recent foods on your iPhone whose
+      names match; nothing is sent for that. Only when you tap Search do the words you typed go,
+      straight from your iPhone, to Open Food Facts' search service (search.openfoodfacts.org),
+      with your iPhone's language, the same app name and, like any web request, your IP address.
+      No account, no ID, and never your saved foods, recent foods or anything you've logged. Steady
+      doesn't keep your searches. Choosing a product looks it up by its barcode, as above.</li>
+    <li><strong>Nothing is saved to Apple Health until you check it.</strong> You choose how much you ate and see
+      every number, which you can change, before anything is saved (see "Apple Health").</li>
+    <li>Product data is © Open Food Facts contributors, under the Open Database License. Steady
+      credits it on the review screen and in Settings → About.</li>
+    </ul>
+    <h2>Subscription</h2>
+    <p>On iPhone, the coach (coach chat and the weekly coach check-in) is an auto-renewable
+    subscription. Everything else in Steady is free. You buy, manage and cancel it through Apple,
+    with your Apple Account. Steady never sees your payment details, and the app keeps no record
+    of its own about your subscription: the App Store is the record.</p>
+    <p>A subscription includes up to 15 coach chat messages a day. The weekly coach check-in has its
+    own allowance and doesn't count against the 15. The daily count resets at midnight UTC; the
+    app shows when that is in your local time.</p>
+    <p><strong>RevenueCat.</strong> Steady uses <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> to handle
+    purchases: showing the plans, buying, restoring, and checking whether your subscription is
+    active.</p>
+    <ul>
+    <li>RevenueCat identifies this install by a random ID it makes. There's no sign-in, and
+      Steady doesn't give it your name, email, Apple ID, any Health data, anything from the coach,
+      or any advertising or attribution identifier.</li>
+    <li>It receives your purchase records from Apple (which plan, when it was bought and renews,
+      its price and country), your device type and iOS version, and Apple's identifierForVendor,
+      an ID Apple gives each app developer for a device, which RevenueCat's iOS SDK sends with
+      every request.</li>
+    <li>RevenueCat processes this for Steady under its standard data processing agreement, and
+      stores it on Amazon Web Services in the United States. It's never used for advertising.</li>
+    </ul>
+    <p><strong>Steady's coach server checks the subscription.</strong> Each coach request carries Apple's signed
+    record of your subscription (a StoreKit signed transaction), so Steady's coach server can
+    check that it's genuine and active. It goes to Steady's server only, never to Anthropic. It
+    contains the product (monthly or yearly), the purchase and expiry dates, the price and
+    currency, the App Store country, and Apple's transaction IDs, including the original
+    transaction ID, which stays the same across renewals. It contains nothing about you: no name,
+    email or Apple ID.</p>
+    <p>Steady's server keeps:</p>
+    <ul>
+    <li>the subscription's original transaction ID, with hashes of the App Attest keys (see
+      "Coach") that used it, so one subscription works on up to 5 devices. Each key's hash is
+      dropped after 30 days unused;</li>
+    <li>how many coach requests the subscription made today and this week, for the limits above;</li>
+    <li>Apple's answer about the subscription's status, for 24 hours.</li>
+    </ul>
+    <p>About once a day, the server asks Apple's App Store Server API for the subscription's status,
+    so a refunded subscription stops working. Its logs hold only a short hash (12 characters) of
+    the subscription's ID and whether it was bought in the App Store or Apple's test environment,
+    never the signed transaction or its IDs. None of this is kept with what you said to the coach
+    or what it replied: the server doesn't keep those at all.</p>
     <h2>Apple Health</h2>
-    <p>With your permission, Steady reads your daily steps, active energy, resting energy, weight and calories eaten (dietary energy, which apps like Cal AI can write to Apple Health) from Apple Health and shows them in the app. Weight shows as a smoothed trend and that day's reading. When Apple Health has calories eaten for a day, Steady shows that total in place of one you imported from a Cal AI PDF; the imported total stays as it was. Steady:</p>
+    <p>On iPhone, with your permission, Steady reads your daily steps, active energy, resting
+    energy, weight and calories eaten (dietary energy, which apps like Cal AI can write to Apple
+    Health) from Apple Health and shows them in the app, and, from version 1.2.0, once you log
+    food in Steady and allow it, protein, carbs and fat. Weight shows as a smoothed trend and that day's reading.
+    When another app (like Cal AI) has written calories eaten to Apple Health for a day, the
+    iPhone shows that total in place of one you imported from a Cal AI PDF; from version 1.2.0,
+    food you log in Steady is added to whichever of the two the day has. The imported total stays as it was, and
+    it's what your Mac shows. Steady:</p>
     <ul>
-      <li>reads them fresh from Apple Health each time and doesn't save them, so Steady never puts them in its iCloud storage or in its own data on the iPhone (and so they aren't in Steady's part of an iCloud Backup or in the data export);</li>
-      <li>never writes anything to Apple Health;</li>
-      <li>never shares them with anyone, and never uses them for advertising. An export you make yourself (Settings → Export) includes a short summary of each coach session, and a summary may mention a number the coach discussed.</li>
+    <li>reads them fresh from Apple Health each time and doesn't save them, so Steady never puts
+      them in its iCloud storage or in its own data on the iPhone (and so they aren't in Steady's
+      part of an iCloud Backup or in the data export);</li>
+    <li>writes two things to Apple Health, and only when you save them: a weight you log in
+      Steady (Log weight, on Today's weight card), and, from version 1.2.0, food you log in
+      Steady: each item's calories, its protein, carbs and fat when you add them, its name and
+      amount, and whether its numbers were an estimate you checked before saving. They go into
+      Apple Health, not into Steady's iCloud storage or its own data. Steady asks for permission
+      to write weight the first time you save one, and to write food the first time you save
+      food. It only ever changes or deletes food it wrote itself, never what other apps wrote;</li>
+    <li>never shares them with anyone, with two exceptions: if you turn on the coach, a coach
+      conversation sends the week's daily totals (not weight, protein, carbs or fat) to
+      Anthropic, only to write the coach's replies (see "Coach"); and a Story picture you make
+      and share yourself (see below) shows the ones you switch on;</li>
+    <li>never uses them for advertising. An export you make yourself (Settings → Export) includes
+      a short summary of each coach session, and a summary may mention a number the coach
+      discussed.</li>
     </ul>
-    <p>Apple Health keeps its own copy of this data, and syncs it through iCloud if you've turned on Health in iCloud. That's Apple's storage, managed in the Health app and your iCloud settings, not Steady's. You can turn off Steady's access at any time in the Health app or in Settings → Privacy &amp; Security → Health.</p>
-
+    <p>Apple Health keeps its own copy of this data, and syncs it through iCloud if you've turned
+    on Health in iCloud. That's Apple's storage, managed in the Health app and your iCloud
+    settings, not Steady's. You can turn off Steady's access at any time in the Health app or in
+    Settings → Privacy &amp; Security → Health. The Mac app doesn't use Apple Health.</p>
+    <h2>Anonymous usage events</h2>
+    <p>Steady sends anonymous usage events to <a href="https://posthog.com/privacy">PostHog</a>, an analytics
+    service, so the developer can see which features get used and where things go wrong. This is
+    on by default, in the App Store version and in TestFlight betas, and you can turn it off at
+    any time.</p>
+    <ul>
+    <li><strong>What's sent:</strong> that something happened, with a few yes/no answers, labels or counts and
+      nothing more. The events are: the app was installed, opened or closed; a check-in was saved
+      (and whether it was logged, partial or skipped); a Cal AI PDF import finished (how many days
+      it had) or failed; the craving check-in reached its end; whether the coach can run on this
+      iPhone (and if not, why: it's switched off, or this iPhone can't be verified); where you
+      heard about Steady, if you answer that question when you first open the app (one of: a
+      friend or family, Instagram, Reddit, App Store search, TikTok, from Steady's founder, something else); which
+      screen of that first-run introduction you left on, if you tap "Not now" (or that it isn't
+      known, if your earlier answers couldn't be read); and, once per launch,
+      whether Apple Health returned any steps and any calories eaten logged by another app in
+      the last seven days (yes or no, not the amounts). From version 1.1.2, also: which of Steady's screens you open and
+      how many seconds you stay on each, and whether you left it by leaving Steady or putting it
+      in the background (the screen's name, such as "Today" or "Week", never what's on it); which buttons you tap, by a fixed
+      name such as "Talk now" or the Week tab; which screens of the first-run introduction you
+      reach, and that you finished it; whether you subscribed or chose "Not now" on the plans
+      screen, and whether you allowed the coach, or (from version 1.2.0) food estimates, on its
+      permission screen, with where you opened them from (such as Today or Settings); and, when a coach conversation ends, how many
+      messages you sent and, for the weekly check-in, how many of its topics you reached (not
+      what anyone wrote); and, from version 1.1.2, when you share a Story picture: whether you
+      shared it, closed the share sheet without sharing, or iOS didn't say; for a completed share
+      only, the kind of app it went to (Instagram, Messages, Photos or another app, never which
+      other app); and which of its switches were on (yes or no, never the numbers on it). From
+      version 1.2.0, also: when you save food to Apple Health, either from Log food or in one tap
+      from a saved or recent food in the + sheet, how you logged it (spoken, typed,
+      photographed, added by hand, read from a label, scanned from a barcode, found by a search,
+      saved food or recent food), how many items were saved, and whether you changed any item before saving
+      (never what you ate, its name, an amount, calories or any other nutrition number). Each event also carries the app version, the iPhone model, the iOS
+      version, language and time zone, and a random ID made for this install.</li>
+    <li><strong>What's never sent:</strong> your calories, steps, weight or any other Health value, what you
+      ate, your
+      check-in dates, anything about a craving beyond reaching the end, anything you or the coach
+      wrote, your name, email or Apple ID. There's no screen recording and no tracking across
+      other apps or websites.</li>
+    <li>PostHog receives your IP address with each request, as any web service does; Steady's
+      PostHog project is set to discard it.</li>
+    <li><strong>Turning it off:</strong> Settings → Usage sharing → "Share anonymous usage". Steady stops
+      sending at once and remembers the choice on that iPhone.</li>
+    </ul>
     <h2>What Steady doesn't do</h2>
     <ul>
-      <li>No Steady servers: nothing is sent to the developer or to anyone else. That includes the coach, which runs on the iPhone itself.</li>
-      <li>No analytics, advertising or tracking, and no third-party services that receive your data.</li>
-      <li>No selling or sharing of your data.</li>
+    <li>No Steady servers that keep your data. What leaves your devices: the coach's
+      conversations, if you turn it on, which go through Steady's coach server, which keeps none
+      of it, to Anthropic, only for the coach's replies (see "Coach"); from version 1.2.0, food
+      estimates, if you allow them, by the same route, only to estimate the meal (see "Food
+      estimates"); from version 1.2.0, a barcode you scan, its number, and the words of a food
+      search you send (with the app's name and your IP address, as any web request carries), to
+      Open Food Facts, only to look the product up (see "Scanning a barcode or searching for a
+      food"); if you subscribe, your
+      purchase records, through RevenueCat, and Apple's signed record of the subscription, which
+      Steady's coach server checks, keeping only the purchase ID, key hashes and counts described
+      in "Subscription"; and the anonymous usage events, which the developer sees in PostHog (see
+      "Anonymous usage events").</li>
+    <li>No advertising or tracking. The third parties that receive anything are Anthropic, for the
+      coach's replies and food estimates with your permission, RevenueCat, for purchases, PostHog, for the
+      anonymous usage events described above, and Open Food Facts, for a barcode you scan or a
+      food you search for (its number, or the words you searched, with the app's name and your IP
+      address, as any web request carries).</li>
+    <li>No selling of your data, and no sharing of it beyond those four.</li>
     </ul>
-    <p>Apple may pass crash reports to the developer if you've turned on sharing with app developers in your iPhone's analytics settings, and feedback you send through TestFlight goes to the developer. Both are handled by Apple, not by Steady.</p>
-    <p>When you choose to share something, such as a week card image or an export file, it goes where you send it through the system share sheet. Steady doesn't send it anywhere itself.</p>
-
+    <p>Apple may pass crash reports to the developer if you've turned on sharing with app
+    developers in your device's analytics settings, and feedback you send through TestFlight goes
+    to the developer. Both are handled by Apple, not by Steady.</p>
+    <p>When you choose to share something, such as a week card image or an export file, it goes
+    where you send it through the system share sheet. Steady doesn't send it anywhere itself.
+    The Story picture (Today → this week's card → Share) always shows your check-ins. Each time,
+    you choose whether it also shows calories eaten, calories burned and steps, and how much your
+    weight changed as a percentage, over the past week or since the date it names (never your
+    weight itself). They start on,
+    and you can turn any of them off before you share.</p>
     <h2>Your data, your control</h2>
     <ul>
-      <li><strong>Export:</strong> in Steady's Settings you can export your data as CSV or JSON.</li>
-      <li><strong>Delete:</strong> deleting the app removes its data from your iPhone. Craving check-ins can also be deleted on their own in Settings → Cravings, and coach conversations in Settings → Coach. To delete the copy in iCloud, go to Settings → [your name] → iCloud → Manage Storage and delete Steady's data.</li>
+    <li><strong>Export:</strong> in Steady's Settings you can export your data as CSV or JSON. From version
+      1.2.0, on iPhone, the JSON file also has your saved foods (the CSV doesn't).</li>
+    <li><strong>Delete:</strong> deleting the app removes its data from that device. Craving check-ins can also
+      be deleted on their own in Settings → Cravings, coach conversations in Settings →
+      Coach, and (from version 1.2.0) saved foods in Settings → Saved foods. To delete the copy in iCloud, go to Settings → [your name] → iCloud → Manage Storage
+      (on Mac: System Settings → [your name] → iCloud → Manage) and delete Steady's data.</li>
+    <li><strong>Coach:</strong> turn it on or off in Settings → Coach. Off, it sends nothing.</li>
+    <li><strong>Food estimates</strong> (from version 1.2.0): turn them on or off in Settings → Food estimates.
+      Off, they send nothing; adding food by hand still works.</li>
+    <li><strong>Subscription:</strong> manage or cancel it in Settings → Subscription → "Manage subscription",
+      or in your Apple Account's subscriptions. Cancelling doesn't delete your coach
+      conversations.</li>
     </ul>
-
     <h2>Changes</h2>
-    <p>If this policy changes, the updated version will be posted at this address with a new effective date.</p>
-
+    <p>If this policy changes, the updated version will be posted at this address with a new
+    effective date.</p>
     <h2>Contact</h2>
-    <p>Privacy questions or data requests: email <a href="mailto:jordannnabugwu@gmail.com?subject=Steady%20privacy"><strong>jordannnabugwu@gmail.com</strong></a>. Other questions about the app: <a href="/steady/support">Steady support</a>.</p>
+    <p>Privacy questions or data requests: email <a href="mailto:jordannnabugwu@gmail.com?subject=Steady%20privacy"><strong>jordannnabugwu@gmail.com</strong></a>. Please don't post personal
+    details in public GitHub issues. Other questions about the app: <a href="https://github.com/jnnabugwu/steady/issues">https://github.com/jnnabugwu/steady/issues</a>.</p>
   </main>
 
   <footer>
