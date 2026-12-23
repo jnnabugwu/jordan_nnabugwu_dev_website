@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UXZV3C926U.com.jmagic.steady"],
+        "components": [
+          {
+            "/": "/steady/join",
+            "comment": "Steady group invites. The code is in the fragment."
+          }
+        ]
+      }
+    ]
+  }
+}
