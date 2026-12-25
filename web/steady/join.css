@@ -1,0 +1,65 @@
+/* /steady/join only. On top of steady.css: the code card, and light colours,
+   which Steady's other pages don't have. */
+
+.join {
+  --copy-text: #0A0C0C;
+}
+
+@media (prefers-color-scheme: light) {
+  .join {
+    --bg: #F4F6F5;
+    --glass: #FFFFFF;
+    --glass-border: rgba(10,12,12,0.12);
+    --glass-highlight: transparent;
+    --text: #16201E;
+    --text-2: #45504E;
+    --text-3: #55605E;
+    --muted: #55605E;
+    --teal: #2F6F67;
+    --teal-light: #2A655E;
+    --copy-text: #FFFFFF;
+    background: var(--bg);
+  }
+  .join .store-btn:hover { background: #000; color: #fff; }
+}
+
+.join .doc { padding-top: 16px; }
+.join .doc .lead { max-width: none; margin-top: 16px; }
+.join section { padding: 26px; }
+.join .code-card { margin-top: 28px; text-align: center; }
+.join .code-card h2 { margin-top: 0; font-size: 17px; letter-spacing: 0; }
+
+/* The `hidden` attribute, over any display above. */
+.join [hidden] { display: none; }
+
+.join .doc .code {
+  margin-top: 10px;
+  color: var(--teal-light);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: clamp(30px, 10vw, 44px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  white-space: nowrap;
+  -webkit-user-select: all;
+  user-select: all;
+}
+
+.join .copy {
+  margin-top: 16px;
+  min-height: 48px;
+  width: 100%;
+  max-width: 320px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--teal-light);
+  color: var(--copy-text);
+  font: 600 17px var(--font);
+  cursor: pointer;
+}
+
+.join .doc .copy-status { margin-top: 8px; min-height: 1.6em; font-size: 15px; }
+
+.join .steps { margin-top: 14px; padding-left: 24px; display: grid; gap: 12px; }
+.join .store-btn { margin-top: 10px; }
+.join footer a { display: inline-block; padding: 10px 0; }

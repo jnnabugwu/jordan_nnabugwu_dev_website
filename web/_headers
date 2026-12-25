@@ -1,2 +1,9 @@
 /.well-known/apple-app-site-association
   Content-Type: application/json
+
+# Steady's invite page (web/steady/join.html): nothing from other sites, no
+# referrer, out of search.
+/steady/join
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
