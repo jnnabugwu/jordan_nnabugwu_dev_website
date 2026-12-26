@@ -109,6 +109,22 @@ h2 { font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 38px); line
 .k-steps { color: var(--steps); }
 .k-teal { color: var(--teal-light); }
 
+/* Charles's stickers: see-through PNGs with a white die-cut edge */
+.sticker { display: block; width: 240px; max-width: 100%; height: auto; }
+
+/* Coming soon: groups */
+.hero-soon { margin-top: 22px; }
+.hero-soon .badge { text-decoration: none; }
+.soon-section { padding: 24px 0; }
+.soon { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; background: var(--teal-tint); border-color: var(--teal-border); }
+.soon .kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
+.soon p:not(.kicker) { margin-top: 14px; color: var(--text-2); }
+.soon .sticker { width: 300px; }
+.doc .sticker { width: 170px; margin-top: 28px; }
+.doc .soon { margin-top: 18px; gap: 28px; }
+.doc .soon .sticker { width: 220px; margin-top: 0; }
+.doc .soon p:first-child { margin-top: 0; }
+
 /* Privacy strip */
 .privacy-grid { margin-top: 28px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .privacy-grid h3 { font-size: 17px; font-weight: 600; margin-bottom: 8px; }
@@ -160,6 +176,10 @@ footer a:hover { color: var(--text); }
   .feature { grid-template-columns: 1fr; gap: 28px; padding: 32px 0; }
   .feature:nth-of-type(even) .feature-shot { order: 0; }
   .feature-shot .phone { max-width: 240px; }
+  .soon, .doc .soon { grid-template-columns: 1fr; gap: 24px; }
+  .soon .sticker { justify-self: center; }
+  .sticker { width: 200px; }
+  .soon .sticker { width: 240px; }
   .privacy-grid { grid-template-columns: 1fr; }
   .reqs div { grid-template-columns: 1fr; gap: 4px; }
 }
