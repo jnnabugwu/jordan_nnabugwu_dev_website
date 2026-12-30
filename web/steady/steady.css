@@ -97,7 +97,6 @@ h2 { font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 38px); line
 .feature:nth-of-type(even) .feature-shot { order: -1; }
 .feature-shot { justify-self: center; }
 .feature-shot .phone { max-width: 270px; }
-.crop { width: 100%; max-width: 440px; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--glass-border); box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
 .feature h3 { font-family: var(--font-display); font-size: 26px; line-height: 1.2; letter-spacing: -0.015em; font-weight: 700; }
 .feature p { margin-top: 14px; color: var(--text-2); }
 .feature .kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
@@ -120,6 +119,7 @@ h2 { font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 38px); line
 .soon .kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
 .soon p:not(.kicker) { margin-top: 14px; color: var(--text-2); }
 .soon .sticker { width: 300px; }
+.soon .phone { width: 250px; }
 .doc .sticker { width: 170px; margin-top: 28px; }
 .doc .soon { margin-top: 18px; gap: 28px; }
 .doc .soon .sticker { width: 220px; margin-top: 0; }
@@ -177,7 +177,7 @@ footer a:hover { color: var(--text); }
   .feature:nth-of-type(even) .feature-shot { order: 0; }
   .feature-shot .phone { max-width: 240px; }
   .soon, .doc .soon { grid-template-columns: 1fr; gap: 24px; }
-  .soon .sticker { justify-self: center; }
+  .soon .sticker, .soon .phone { justify-self: center; }
   .sticker { width: 200px; }
   .soon .sticker { width: 240px; }
   .privacy-grid { grid-template-columns: 1fr; }
